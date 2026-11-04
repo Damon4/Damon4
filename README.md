@@ -17,6 +17,9 @@ I'm Dmitry, a frontend developer and fullstack engineer. I build web application
 
 My work spans responsive interfaces, reusable components, state management, API integration and databases. I turn Figma designs into working interfaces and connect them to application logic.
 
+- **Professional experience:** 2012–present.
+- **Education:** Higher education.
+
 ## Tech stack
 
 | Area | Technologies |
