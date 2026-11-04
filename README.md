@@ -33,6 +33,18 @@ My work spans responsive interfaces, reusable components, state management, API 
 | Build & design | Webpack · Figma |
 | AI tools | OpenAI Codex |
 
+## Selected work
+
+### Stack by Bidster
+
+A responsive advertising platform landing page with animated product previews, interactive campaign settings, placement selectors and analytics tables.
+
+[![Stack landing page — live preview](./assets/stack-preview.png)](https://stack-landing-rust.vercel.app)
+
+**Stack:** Astro 5 · Tailwind CSS 4 · TypeScript · JavaScript · PostCSS · Vite · Vercel
+
+**[Explore the live preview →](https://stack-landing-rust.vercel.app)**
+
 ## AI in my workflow
 
 I use **OpenAI Codex** to help implement features, refactor code, investigate bugs and draft tests.
