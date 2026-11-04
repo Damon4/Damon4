@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Dmitry Schekotov — Frontend / Fullstack Engineer</title>
-  <desc id="desc">Dark banner with mint and blue accents. TypeScript, React, Vue and NestJS. AI-assisted development with OpenAI Codex.</desc>
+  <desc id="desc">Dark banner with mint and blue accents. TypeScript, React, Vue and NestJS.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0D1117"/>
@@ -22,8 +22,6 @@
   <text x="64" y="137" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Dmitry Schekotov</text>
   <text x="66" y="180" fill="#C1CEDB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="24">Frontend / Fullstack Engineer</text>
   <text x="66" y="222" fill="#8EA3B6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18">TypeScript · React / Next.js · Vue / Nuxt · NestJS</text>
-  <rect x="64" y="258" width="330" height="35" rx="17.5" fill="#6EE7B7" fill-opacity="0.07" stroke="#6EE7B7" stroke-opacity="0.25"/>
-  <text x="84" y="281" fill="#9AECCB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14">AI-assisted development · OpenAI Codex</text>
   <g transform="translate(895 87)">
     <rect width="220" height="166" rx="18" fill="#0D1720" stroke="#314356"/>
     <circle cx="23" cy="23" r="4" fill="#64748B"/>
