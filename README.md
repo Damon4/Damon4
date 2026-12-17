@@ -31,7 +31,6 @@ My work spans responsive interfaces, reusable components, state management, API 
 | Backend | NestJS · API development & integration |
 | Databases | PostgreSQL · MongoDB |
 | Build & design | Webpack · Figma |
-| AI tools | OpenAI Codex |
 
 ## Selected work
 
@@ -54,15 +53,3 @@ A responsive advertising platform landing page with animated product previews, i
 **Stack:** Astro 5 · Tailwind CSS 4 · TypeScript · JavaScript · PostCSS · Vite · Vercel
 
 **[Explore the live preview →](https://stack-landing-rust.vercel.app)**
-
-## AI in my workflow
-
-I use **OpenAI Codex** to help implement features, refactor code, investigate bugs and draft tests.
-
-I review the changes, adapt them to the project's architecture and verify the behavior before shipping.
-
----
-
-<p align="center">
-  <sub>Frontend craft · Fullstack development · AI-assisted workflow</sub>
-</p>
