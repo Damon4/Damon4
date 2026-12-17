@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Dmitry Schekotov — Frontend / Fullstack Engineer. React, Vue, NestJS." width="100%" />
+  <img src="./assets/header.svg" alt="Dmitry — Frontend / Fullstack Engineer. React, Vue, NestJS." width="100%" />
 </p>
 
 <p align="center">
@@ -34,6 +34,16 @@ My work spans responsive interfaces, reusable components, state management, API 
 | AI tools | OpenAI Codex |
 
 ## Selected work
+
+### DEMIAN — Beyond the Interface
+
+My interactive 3D portfolio. Explore a nighttime city, visit a developer lab, and browse six interface demos in a VR project archive. Follow the guided tour or explore at your own pace.
+
+[![DEMIAN on a rooftop overlooking the city at night](https://damon4.github.io/portfolio/preview.jpg)](https://damon4.github.io/portfolio/)
+
+**Stack:** TypeScript · React · Three.js · React Three Fiber · Web Audio API
+
+**[Explore the portfolio →](https://damon4.github.io/portfolio/)**
 
 ### Stack by Bidster
 
